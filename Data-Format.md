@@ -1,0 +1,34 @@
+# Data Format structure
+
+----
+From the discussion on November 7th 2017, we agreed on this HDF5 data structure:
+
+
+- One group "Cameras"
+    - Group LSTCam
+        - Dataset Images = 1D arrays stacked
+        - Dataset Mean arrival Time = 1D arrays stacked
+        - Dataset EventId
+        - Dataset Run Number
+        - Dataset telescopeId
+    - Group Nectar
+    - Group Flash
+    - Group ...
+
+- One group simulation_metadata
+    - Dataset Energy
+    - Dataset Altitude
+    - Dataset Azimuth
+    - Dataset EventId
+    - Dataset Run Number
+    - other datasets to be completed
+
+- One group Telescope_infos
+    - Dataset telescopeId
+    - Dataset telescope_position
+    - Dataset pixels_position
+    - Dataset telescope_focal
+
+
+We need also to store the simtel files names or input card for the provenance of the files we used to create the HDF5 and the calibration algorithm/config.
+We might also want a HDF5 version number.
