@@ -6,7 +6,7 @@ From the discussion on November 7th 2017, we agreed on this HDF5 data structure:
 
 - One group "Cameras"
     - Group LSTCam
-        - Dataset Images = 1D arrays stacked
+        - Dataset Calibrated integrated images = 1D arrays stacked
         - Dataset Mean arrival Time = 1D arrays stacked
         - Dataset EventId
         - Dataset Run Number
