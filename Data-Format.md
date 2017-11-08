@@ -12,16 +12,25 @@ From the discussion on November 7th 2017, we agreed on this HDF5 data structure:
         - Dataset Run Number
         - Dataset telescopeId
     - Group Nectar
+        - Same datasets for all cameras
     - Group Flash
-    - Group ...
+    - Group SCT
+    - Group ASTRI
+    - Group DC
+    - Group GCT
 
-- One group simulation_metadata
+- One group shower_metadata
     - Dataset Energy
     - Dataset Altitude
     - Dataset Azimuth
-    - Dataset EventId
-    - Dataset Run Number
-    - other datasets to be completed
+    - Dataset ShowerId
+    - Dataset run_number
+    - Dataset height_first_interaction
+
+- One group event_metadata
+    - Dataset eventId
+    - Dataset run_number
+    - Dataset impact_point_position
 
 - One group Telescope_infos
     - Dataset telescopeId
